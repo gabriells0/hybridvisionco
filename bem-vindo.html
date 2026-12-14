@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<title>Bem-vindo à Hybrid Vision — Envie seu briefing</title>
+<meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d1d1f;--ink-2:#424245;--muted:#6e6e73;--line:#d2d2d7;--soft:#f5f5f7;--accent:#0071e3;--accent-2:#b64400}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.5;letter-spacing:-.02em}
+  a{color:#0066cc;text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  nav{border-bottom:1px solid rgba(0,0,0,.08);background:rgba(255,255,255,.72);position:sticky;top:0;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);z-index:10}
+  .nav-in{max-width:1024px;margin:0 auto;padding:0 22px;height:52px;display:flex;align-items:center;justify-content:space-between}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:600;font-size:17px;letter-spacing:-.02em;color:var(--ink)}
+  .logo:hover{text-decoration:none}
+  .brand-mark{width:26px;height:26px;display:block}
+  .brand-mark img,.brand-mark svg{width:100%;height:100%;object-fit:contain}
+  .back{font-size:12.5px;color:#0066cc}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:980px;font-weight:400;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+  .btn-dark{background:#0071e3;color:#fff}
+  .btn-dark:hover{background:#0077ed;text-decoration:none}
+  .eyebrow{font-size:17px;font-weight:600;color:var(--accent-2);margin-bottom:8px}
+  h1{font-size:clamp(36px,5.4vw,56px);line-height:1.06;letter-spacing:-.04em;font-weight:700}
+  .lead{font-size:19px;color:var(--muted);margin-top:16px;line-height:1.42}
+  footer{background:var(--soft);padding:22px 0 30px;margin-top:96px;font-size:12px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:var(--muted)}
+</style>
+<style>
+  .hero{padding:72px 0 40px}
+  .ok{display:inline-flex;align-items:center;gap:10px;background:#EEFBF1;color:#17803D;border:1px solid #CDEFD7;border-radius:999px;padding:7px 16px;font-size:14px;font-weight:600;margin-bottom:24px}
+  .steps{display:grid;gap:14px;margin:36px 0 8px}
+  .step{display:flex;gap:16px;align-items:flex-start;background:var(--soft);border-radius:20px;padding:22px 24px}
+  .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+  .step b{display:block;font-size:16px;margin-bottom:2px}
+  .step span{color:var(--muted);font-size:15px}
+  .card{border-radius:28px;padding:40px;margin-top:40px;background:var(--soft)}
+  .card h2{font-size:28px;letter-spacing:-.03em;margin-bottom:6px}
+  .card .sub{color:var(--muted);margin-bottom:28px}
+  fieldset{border:0;margin-bottom:30px}
+  legend{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2);margin-bottom:14px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  label small{font-weight:400;color:var(--muted)}
+  .f{margin-bottom:16px}
+  input,select,textarea{width:100%;font-family:inherit;font-size:16px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+  textarea{min-height:96px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid rgba(91,75,255,.35);border-color:var(--accent)}
+  .chk{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:var(--ink-2);background:#fff;border-radius:14px;padding:16px}
+  .chk input{width:18px;height:18px;margin-top:3px;flex:0 0 18px}
+  .submit{width:100%;margin-top:20px;height:56px;font-size:16px}
+  .tips{background:#000;color:#f5f5f7;border-radius:20px;padding:28px 30px;margin-top:40px}
+  .tips h3{font-size:20px;letter-spacing:-.02em;margin-bottom:12px}
+  .tips ul{padding-left:20px;color:#d2d2d7;display:grid;gap:8px;font-size:15px}
+  .sent{display:none;text-align:center;padding:40px 10px}
+  .sent .big{font-size:48px}
+  .sent h2{margin:10px 0 8px}
+  body.is-sent .sent{display:block}
+  body.is-sent #briefing{display:none}
+  @media(max-width:700px){.row{grid-template-columns:1fr}.card{padding:24px}.hero{padding:48px 0 24px}}
+</style>
+</head>
+<body>
+<nav><div class="nav-in"><a href="index.html" class="logo"><span class="brand-mark" id="brandMark"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="eg" x1="0" x2="1"><stop offset="0" stop-color="#2997ff"/><stop offset=".55" stop-color="#a259ff"/><stop offset="1" stop-color="#ff6a3d"/></linearGradient></defs><path d="M2.5 16C6 9.5 10.6 6.5 16 6.5S26 9.5 29.5 16C26 22.5 21.4 25.5 16 25.5S6 22.5 2.5 16z" fill="none" stroke="#1d1d1f" stroke-width="2.2" stroke-linejoin="round"/><circle cx="16" cy="16" r="5.6" fill="url(#eg)"/><circle cx="16" cy="16" r="2.2" fill="#1d1d1f"/></svg></span>Hybrid Vision</a><a href="https://billing.stripe.com/p/login/4gMeVd4lzgt86UHd1tasg00" class="back">Gerenciar assinatura</a></div></nav>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="ok">✓ Assinatura confirmada</span>
+    <h1>Bem-vindo à Hybrid Vision.</h1>
+    <p class="lead">Seu pagamento foi aprovado e você vai receber o recibo por e-mail. Agora falta só uma coisa: contar para a gente sobre o seu negócio.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><b>Preencha o briefing abaixo</b><span>Leva uns 5 minutos. Quanto mais detalhes, melhor o resultado.</span></div></div>
+      <div class="step"><div class="n">2</div><div><b>Envie o seu material</b><span>Fotos, vídeos, logo e cardápio ou catálogo, por um link do Google Drive ou WeTransfer.</span></div></div>
+      <div class="step"><div class="n">3</div><div><b>A gente entra em contato</b><span>Em até 1 dia útil, pelo WhatsApp, para aprovar o plano de conteúdo do mês.</span></div></div>
+    </div>
+  </header>
+
+  <div class="card">
+    <form id="briefing" action="https://formsubmit.co/hybridvisionco@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Novo briefing de assinante — Hybrid Vision">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://hybridvision.com.br/bem-vindo.html#enviado">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+      <h2>Briefing do seu negócio</h2>
+      <p class="sub">Essas respostas definem o escopo das suas entregas do mês.</p>
+
+      <fieldset>
+        <legend>Contato</legend>
+        <div class="row">
+          <div class="f"><label>Seu nome</label><input name="Nome" required></div>
+          <div class="f"><label>Nome da empresa</label><input name="Empresa" required></div>
+        </div>
+        <div class="row">
+          <div class="f"><label>E-mail usado na assinatura</label><input type="email" name="email" required></div>
+          <div class="f"><label>WhatsApp</label><input type="tel" name="WhatsApp" placeholder="(21) 99999-9999" required></div>
+        </div>
+        <div class="row">
+          <div class="f"><label>Plano assinado</label>
+            <select name="Plano" required><option value="">Selecione</option><option>Básico</option><option>Pro</option><option>Ultra</option></select></div>
+          <div class="f"><label>Cidade / Estado</label><input name="Cidade" placeholder="Rio de Janeiro / RJ"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Seu negócio</legend>
+        <div class="row">
+          <div class="f"><label>Segmento</label>
+            <select name="Segmento"><option>Restaurante / Alimentação</option><option>Loja / Varejo</option><option>Beleza / Saúde</option><option>Serviços</option><option>Imobiliário</option><option>Outro</option></select></div>
+          <div class="f"><label>Instagram ou site</label><input name="Instagram ou site" placeholder="@suaempresa"></div>
+        </div>
+        <div class="f"><label>O que você vende? Quais produtos ou serviços devem aparecer?</label><textarea name="Produtos e servicos" required></textarea></div>
+        <div class="f"><label>Quem é o seu cliente ideal?</label><textarea name="Publico-alvo" placeholder="Ex.: jovens de 18 a 30 anos da Zona Sul que pedem delivery à noite"></textarea></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Objetivo do mês</legend>
+        <div class="f"><label>Qual é o principal objetivo?</label>
+          <select name="Objetivo"><option>Vender mais / gerar pedidos</option><option>Lançar um produto ou novidade</option><option>Ganhar seguidores e presença</option><option>Divulgar promoção ou data especial</option><option>Fortalecer a marca</option></select></div>
+        <div class="f"><label>Tem alguma promoção, lançamento ou data importante este mês? <small>(opcional)</small></label><textarea name="Datas e promocoes"></textarea></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Estilo</legend>
+        <div class="row">
+          <div class="f"><label>Formato de produção</label>
+            <select name="Formato"><option>Híbrido (imagens reais + IA)</option><option>100% IA</option><option>Não sei, me recomendem</option></select></div>
+          <div class="f"><label>Tom de voz</label>
+            <select name="Tom de voz"><option>Divertido e descontraído</option><option>Sofisticado e premium</option><option>Próximo e acolhedor</option><option>Direto e promocional</option><option>Jovem e ousado</option></select></div>
+        </div>
+        <div class="f"><label>Cores da marca <small>(opcional)</small></label><input name="Cores" placeholder="Ex.: preto, amarelo e vermelho"></div>
+        <div class="f"><label>Referências que você gosta <small>(links de vídeos, perfis ou marcas)</small></label><textarea name="Referencias"></textarea></div>
+        <div class="f"><label>O que você NÃO quer de jeito nenhum? <small>(opcional)</small></label><textarea name="Evitar"></textarea></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Material</legend>
+        <div class="f"><label>Link da pasta com fotos, vídeos e logo <small>(Google Drive, WeTransfer ou Dropbox)</small></label><input name="Link do material" placeholder="https://"></div>
+        <div class="f"><label>Algo mais que a gente deva saber? <small>(opcional)</small></label><textarea name="Observacoes"></textarea></div>
+        <label class="chk"><input type="checkbox" name="Aceite do escopo" value="Sim" required><span>Entendo que o escopo das entregas é definido por este briefing aprovado. Ajustes finos estão incluídos (1 rodada por entrega). Mudanças de conceito depois da aprovação contam como uma nova peça do plano, conforme os <a href="termos.html" target="_blank">Termos de Serviço</a>.</span></label>
+      </fieldset>
+
+      <button class="btn btn-dark submit" type="submit">Enviar briefing →</button>
+    </form>
+
+    <div class="sent">
+      <div class="big">🎬</div>
+      <h2>Briefing recebido!</h2>
+      <p class="lead" style="margin-top:6px">Nossa equipe vai analisar tudo e falar com você pelo WhatsApp em até 1 dia útil.</p>
+    </div>
+  </div>
+
+  <div class="tips">
+    <h3>📱 Guia rápido para gravar com o celular</h3>
+    <ul>
+      <li>Grave na <b>vertical</b>, com a câmera traseira e a lente limpa.</li>
+      <li>Prefira <b>luz natural</b>: perto de janelas ou durante o dia.</li>
+      <li>Faça vídeos curtos de <b>5 a 10 segundos</b>, com movimentos lentos.</li>
+      <li>Mostre a fachada, o ambiente, os produtos de perto e a equipe trabalhando.</li>
+      <li>Fotos do produto: fundo limpo, de frente e em ângulo de 45°.</li>
+      <li>Não se preocupe com a perfeição. O acabamento é com a gente.</li>
+    </ul>
+  </div>
+</div>
+
+<footer><div class="wrap"><span>© 2026 Hybrid Vision Co.</span><span><a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a> · <a href="mailto:hybridvisionco@gmail.com">hybridvisionco@gmail.com</a></span></div></footer>
+<script>if(location.hash==='#enviado'){document.body.classList.add('is-sent');}</script>
+<script>(function(){var m=document.getElementById("brandMark"),i=new Image();i.alt="Hybrid Vision";i.onload=function(){m.innerHTML="";m.appendChild(i)};i.src="logo.png"})()</script>
+</body>
+</html>
