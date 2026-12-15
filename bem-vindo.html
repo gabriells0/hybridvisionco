@@ -83,23 +83,8 @@
   </header>
 
   <div class="card">
-    <form id="briefing" action="https://formsubmit.co/hybridvisionco@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="Novo briefing de assinante — Hybrid Vision">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://hybridvision.com.br/bem-vindo.html#enviado">
-      <input type="hidden" name="_autoresponse" value="Olá! Recebemos o briefing do seu negócio. Obrigado por assinar a Hybrid Vision.
-
-Próximos passos:
-1. Nossa equipe analisa o seu briefing e o material enviado.
-2. Em até 1 dia útil, entramos em contato para aprovar o plano de conteúdo do mês.
-3. A primeira peça é entregue em até 5 dias úteis após a aprovação do briefing. As demais chegam ao longo do mês.
-
-Sua assinatura tem garantia de 7 dias. Para trocar de plano, atualizar o cartão ou cancelar, use o portal do cliente: https://billing.stripe.com/p/login/4gMeVd4lzgt86UHd1tasg00
-
-Dúvidas? É só responder este e-mail ou acessar https://hybridvision.com.br/contato.html
-
-Hybrid Vision Co. | CNPJ 70.530.699/0001-87
-A IA produz. O humano dirige.">
+    <form id="briefing" data-hv-form method="POST">
+      <input type="hidden" name="_tipo" value="briefing">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
       <h2>Briefing do seu negócio</h2>
@@ -187,24 +172,25 @@ A IA produz. O humano dirige.">
 <script>if(location.hash==='#enviado'){document.body.classList.add('is-sent');}</script>
 <script>(function(){var m=document.getElementById("brandMark"),i=new Image();i.alt="Hybrid Vision";i.onload=function(){m.innerHTML="";m.appendChild(i)};i.src="logo.png"})()</script>
 <script>
-/* Envio dos formulários sem sair do site (FormSubmit via AJAX) */
+/* ===== Envio dos formulários (Google Apps Script da Hybrid Vision) ===== */
+var FORM_ENDPOINT='https://script.google.com/macros/s/AKfycbyJCy8EBAyhpkxb560Mfpl1dGc2CY9gs0gu-HWDHcn_0prPD2dv1TpRHwAcTRu_QGEO-Q/exec';
 (function(){
-  document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function(form){
+  document.querySelectorAll('form[data-hv-form]').forEach(function(form){
     form.addEventListener('submit',function(e){
       e.preventDefault();
       if(!form.checkValidity()){form.reportValidity();return;}
       var btn=form.querySelector('button[type=submit]'), old=btn?btn.textContent:'';
       if(btn){btn.disabled=true;btn.textContent='Enviando...';btn.style.opacity='.7';}
-      var url=form.action.replace('formsubmit.co/','formsubmit.co/ajax/');
-      fetch(url,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)})
-        .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {ok:r.ok,j:j};});})
-        .then(function(res){
-          if(res.ok && String(res.j.success)!=='false'){
-            document.body.classList.add('is-sent');
-            var box=document.querySelector('.sent'); if(box) box.scrollIntoView({behavior:'smooth',block:'center'});
-          } else { throw new Error(res.j && res.j.message || 'erro'); }
+      var ctrl=('AbortController' in window)?new AbortController():null;
+      var timer=setTimeout(function(){ if(ctrl) ctrl.abort(); },25000);
+      fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(form)),signal:ctrl?ctrl.signal:undefined})
+        .then(function(){
+          clearTimeout(timer);
+          document.body.classList.add('is-sent');
+          var box=document.querySelector('.sent'); if(box) box.scrollIntoView({behavior:'smooth',block:'center'});
         })
         .catch(function(){
+          clearTimeout(timer);
           if(btn){btn.disabled=false;btn.textContent=old;btn.style.opacity='';}
           alert('Não foi possível enviar agora. Tente de novo em instantes ou escreva para hybridvisionco@gmail.com');
         });
