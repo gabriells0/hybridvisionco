@@ -105,7 +105,7 @@ https://hybridvision.com.br">
       <div class="f"><label>Mensagem</label><textarea name="Mensagem" required></textarea></div>
       <button class="btn btn-dark submit" type="submit">Enviar mensagem</button>
     </form>
-    <div class="sent"><div style="font-size:44px">✓</div><h2>Mensagem recebida.</h2><p class="sub" style="margin-top:6px">Respondemos em até 1 dia útil.</p></div>
+    <div class="sent"><div style="font-size:52px">✓</div><h2>Mensagem enviada!</h2><p class="sub" style="margin-top:8px">Obrigado pelo contato. Nossa equipe vai responder em até 1 dia útil.<br>Enviamos uma confirmação para o seu e-mail. Se não encontrar, confira a caixa de spam.</p></div>
   </div>
   <div class="box info">
     <div class="k">Reclamações e reembolsos</div>
@@ -133,5 +133,31 @@ var WHATSAPP='';
 (function(){if(!WHATSAPP)return;document.querySelectorAll('[data-wa]').forEach(function(el){el.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Olá! Vim pelo site da Hybrid Vision.');el.style.display='';});})();
 </script>
 <script>(function(){var m=document.getElementById("brandMark"),i=new Image();i.alt="Hybrid Vision";i.onload=function(){m.innerHTML="";m.appendChild(i)};i.src="logo.png"})()</script>
+<script>
+/* Envio dos formulários sem sair do site (FormSubmit via AJAX) */
+(function(){
+  document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){form.reportValidity();return;}
+      var btn=form.querySelector('button[type=submit]'), old=btn?btn.textContent:'';
+      if(btn){btn.disabled=true;btn.textContent='Enviando...';btn.style.opacity='.7';}
+      var url=form.action.replace('formsubmit.co/','formsubmit.co/ajax/');
+      fetch(url,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)})
+        .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {ok:r.ok,j:j};});})
+        .then(function(res){
+          if(res.ok && String(res.j.success)!=='false'){
+            document.body.classList.add('is-sent');
+            var box=document.querySelector('.sent'); if(box) box.scrollIntoView({behavior:'smooth',block:'center'});
+          } else { throw new Error(res.j && res.j.message || 'erro'); }
+        })
+        .catch(function(){
+          if(btn){btn.disabled=false;btn.textContent=old;btn.style.opacity='';}
+          alert('Não foi possível enviar agora. Tente de novo em instantes ou escreva para hybridvisionco@gmail.com');
+        });
+    });
+  });
+})();
+</script>
 </body>
 </html>
