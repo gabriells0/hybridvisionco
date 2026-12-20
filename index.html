@@ -77,6 +77,15 @@ img{display:block;max-width:100%}
 .phone{position:relative;justify-self:center;width:100%;max-width:340px;aspect-ratio:9/16;border-radius:44px;background:#000;padding:10px;box-shadow:0 0 0 1.5px #2a2a2c,0 50px 100px -30px rgba(0,0,0,.45),0 30px 60px -40px rgba(41,151,255,.6)}
 .phone-screen{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:#111}
 .phone-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.snd{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 13px;border:0;border-radius:980px;background:rgba(0,0,0,.55);color:#fff;font-family:inherit;font-weight:600;font-size:14px;line-height:1;cursor:pointer;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 0 0 1px rgba(255,255,255,.18);transition:background .2s,opacity .3s}
+.snd:hover{background:rgba(0,0,0,.75)}
+.snd svg{width:20px;height:20px}
+.snd .w1,.snd .w2{display:none}
+.snd.on .w1,.snd.on .w2{display:inline}
+.snd.on .x{display:none}
+.snd.on{opacity:.55;padding:10px}
+.snd.on:hover{opacity:1}
+.snd.on span{display:none}
 .phone-glow{position:absolute;inset:-60px;z-index:-1;background:radial-gradient(closest-side,rgba(41,151,255,.28),rgba(162,89,255,.18) 45%,transparent 75%);filter:blur(10px)}
 
 /* ---------- STRIP ---------- */
@@ -283,6 +292,7 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
     </a>
     <div class="nav-links">
       <a href="como-funciona.html">Como funciona</a>
+      <a href="#clientes" class="nav-cl" style="display:none">Clientes</a>
       <a href="#exemplos">Exemplos</a>
       <a href="#entregas">Entregas</a>
       <a href="#planos">Planos</a>
@@ -298,6 +308,7 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="como-funciona.html">Como funciona</a>
+  <a href="#clientes" class="nav-cl" style="display:none">Clientes</a>
   <a href="#exemplos">Exemplos</a>
   <a href="#entregas">Entregas</a>
   <a href="#planos">Planos</a>
@@ -328,7 +339,8 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
     <div class="phone rv d2" id="showreel">
       <div class="phone-glow"></div>
       <div class="phone-screen">
-        <iframe id="reel" src="https://www.youtube.com/embed/EO5oOmu4bik?autoplay=1&mute=1&loop=1&playlist=EO5oOmu4bik&controls=0&playsinline=1&rel=0&modestbranding=1" title="Showreel Hybrid Vision" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe id="reel" src="https://www.youtube.com/embed/EO5oOmu4bik?autoplay=1&mute=1&loop=1&playlist=EO5oOmu4bik&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" title="Showreel Hybrid Vision" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <button type="button" class="snd" id="sndBtn" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w1" d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="w2" d="M18.8 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="x" d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Ativar som</span></button>
       </div>
     </div>
   </div>
@@ -341,6 +353,89 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
     <div class="strip-item"><b>Garantia de 7 dias.</b><span>Não gostou? Devolvemos 100% do valor.</span></div>
   </div>
 </div>
+
+<script>
+(function(){
+  var b=document.getElementById('sndBtn'), f=document.getElementById('reel'); if(!b||!f) return;
+  var on=false;
+  function cmd(fn,args){ try{ f.contentWindow.postMessage(JSON.stringify({event:'command',func:fn,args:args||[]}),'*'); }catch(e){} }
+  b.addEventListener('click',function(){
+    on=!on;
+    if(on){ cmd('unMute'); cmd('setVolume',[100]); cmd('playVideo'); }
+    else { cmd('mute'); }
+    b.classList.toggle('on',on);
+    b.setAttribute('aria-label', on?'Desativar som do vídeo':'Ativar som do vídeo');
+  });
+})();
+</script>
+<!-- ============ CLIENTES ============ -->
+<style>
+.cl-row{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:56px}
+.cl{display:flex;flex-direction:column;align-items:center;text-align:center;width:260px}
+.cl .ex-phone{max-width:260px}
+.cl-badge{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:12px;font-weight:600;color:#1a7f37;background:#e9f7ee;border-radius:980px;padding:4px 11px}
+.cl-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#1a7f37}
+.cl h3{font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-top:10px}
+.cl p{font-size:15px;color:var(--text-2);margin-top:4px}
+.cl a.cl-ig{font-size:15px;color:var(--link);margin-top:6px}
+.cl a.cl-ig:hover{text-decoration:underline}
+.cl-info{display:flex;flex-direction:column;align-items:center}
+.cl-txt{max-width:420px;line-height:1.5;margin-top:14px!important}
+.cl-row.single .cl{flex-direction:row;width:auto;max-width:860px;gap:64px;text-align:left;align-items:center;background:var(--gray);border-radius:32px;padding:44px 56px}
+.cl-row.single .cl .ex-phone{flex:0 0 260px}
+.cl-row.single .cl-info{align-items:flex-start}
+.cl-row.single .cl-badge{margin-top:0}
+.cl-row.single .cl h3{font-size:clamp(30px,3.4vw,40px);line-height:1.08}
+.cl-row.single .cl p{font-size:17px}
+.cl-row.single .cl a.cl-ig{font-size:17px;margin-top:18px}
+@media (max-width:833px){
+  .cl-row{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:40px -22px 0;padding:0 22px 8px;scrollbar-width:none}
+  .cl-row::-webkit-scrollbar{display:none}
+  .cl{flex:0 0 74%;width:auto;scroll-snap-align:center}
+  .cl .ex-phone{max-width:240px}
+  .cl-row.single{justify-content:center;overflow:visible}
+  .cl-row.single .cl{flex:1 1 auto;flex-direction:column;text-align:center;gap:24px;padding:28px 22px 32px;border-radius:28px}
+  .cl-row.single .cl .ex-phone{flex:none;width:100%}
+  .cl-row.single .cl-info{align-items:center}
+}
+</style>
+<section id="clientes" style="display:none">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="eyebrow">Clientes</div>
+      <h2 class="h-sec">Negócios reais.<br>Anúncios no ar.</h2>
+      <p class="sub">Marcas que já anunciam com a Hybrid Vision.</p>
+    </div>
+    <div class="cl-row" id="clRow"></div>
+  </div>
+</section>
+<script>
+/* CLIENTES REAIS: para adicionar um cliente, copie uma linha e preencha.
+   youtube = só o código do vídeo (depois de /shorts/). Cliente sem vídeo não aparece no site. */
+var CLIENTES=[
+  {nome:'Boutique Santa Carne', segmento:'', cidade:'Praia Grande/SP', instagram:'boutiquesantacarne', youtube:'s0xW5tMXA2U', texto:'Anúncio produzido pela Hybrid Vision a partir de fotos da própria loja: o ambiente e a equipe da casa.'}
+];
+(function(){
+  var row=document.getElementById('clRow'), n=0;
+  CLIENTES.forEach(function(c){
+    var id=(c.youtube||'').trim(); if(!id) return; n++;
+    var el=document.createElement('div'); el.className='cl';
+    var ph=document.createElement('div'); ph.className='ex-phone';
+    var sc=document.createElement('div'); sc.className='ex-screen';
+    sc.setAttribute('data-yt',id); sc.setAttribute('data-t','Anúncio '+c.nome); /* o vídeo é montado pelo script dos Exemplos */
+    ph.appendChild(sc); el.appendChild(ph);
+    var info=document.createElement('div'); info.className='cl-info';
+    var b=document.createElement('span'); b.className='cl-badge'; b.textContent='Cliente'; info.appendChild(b);
+    var h=document.createElement('h3'); h.textContent=c.nome; info.appendChild(h);
+    var p=document.createElement('p'); p.textContent=c.segmento?(c.segmento+' · '+c.cidade):c.cidade; info.appendChild(p);
+    if(c.texto){var t=document.createElement('p'); t.className='cl-txt'; t.textContent=c.texto; info.appendChild(t);}
+    if(c.instagram){var a=document.createElement('a'); a.className='cl-ig'; a.href='https://www.instagram.com/'+c.instagram+'/'; a.target='_blank'; a.rel='noopener'; a.textContent='@'+c.instagram; info.appendChild(a);}
+    el.appendChild(info);
+    row.appendChild(el);
+  });
+  if(n){document.getElementById('clientes').style.display='';document.querySelectorAll('.nav-cl').forEach(function(x){x.style.display=''}); if(n===1) row.classList.add('single');}
+})();
+</script>
 
 <!-- ============ COMO FUNCIONA ============ -->
 <section id="como-funciona" class="dark">
