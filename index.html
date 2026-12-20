@@ -376,6 +376,7 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
 .ex-formats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:64px}
 .ex-formats div{background:#fff;border-radius:22px;padding:26px 28px;font-size:16px;color:var(--text-2);line-height:1.5}
 .ex-formats b{display:block;color:var(--text);font-size:19px;font-weight:700;letter-spacing:-.02em;margin-bottom:4px}
+@media (min-width:834px){.ex-row{grid-template-columns:repeat(4,minmax(0,1fr));width:min(1240px,calc(100vw - 44px));position:relative;left:50%;transform:translateX(-50%)}}
 .ex-hint{display:none;text-align:center;font-size:13px;color:var(--text-3);margin-top:14px}
 @media (max-width:833px){
   .ex-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:44px -22px 0;padding:0 22px 8px;scrollbar-width:none}
@@ -395,6 +396,12 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
     </div>
     <!-- Para cada vídeo: cole em data-yt só o ID do YouTube (o código depois de /shorts/ ou de watch?v=). Vazio = mostra o espaço reservado. -->
     <div class="ex-row">
+      <div class="ex">
+        <div class="ex-phone"><div class="ex-screen" data-yt="QAMn5khIGTE" data-t="Comercial de loja de decoração"></div></div>
+        <div class="tile-tag">Loja de decoração</div>
+        <h3>Do perfil parado à loja cheia.</h3>
+        <p>Um lojista sem clientes vira uma história com cara de filme.</p>
+      </div>
       <div class="ex">
         <div class="ex-phone"><div class="ex-screen" data-yt="FpqiZoq40ng" data-t="Comercial de cafeteria"></div></div>
         <div class="tile-tag">Cafeteria</div>
