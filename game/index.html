@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Caiçara Game | Hybrid Vision Co.</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#06161e">
+<meta name="description" content="Um robô entregador contra os vermes na orla de São Vicente e Santos. Mundo aberto, dez missões, direto no navegador, no celular ou no computador.">
+<link rel="canonical" href="https://hybridvision.com.br/game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hybrid Vision Co.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Caiçara Game">
+<meta property="og:description" content="Um robô entregador contra os vermes na orla de São Vicente e Santos. Mundo aberto, dez missões, direto no navegador, no celular ou no computador.">
+<meta property="og:url" content="https://hybridvision.com.br/game/">
+<meta property="og:image" content="https://hybridvision.com.br/game/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O robô do Caiçara Game pedalando na ciclovia de Santos, perseguido por vermes roxos">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icone-180.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="manifest" href="jogo.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Caiçara">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="jogo.css?v=7165d02d">
+</head>
+<body>
+<canvas id="tela" tabindex="-1" aria-label="Caiçara Game"></canvas>
+
+<div id="hud" class="some">
+  <section id="obj" aria-live="polite"><p id="obj-n"></p><h2 id="obj-t"></h2><p id="obj-s"></p><b id="obj-c"></b></section>
+  <div id="rota"><i id="rota-f"></i><img id="rota-a" src="ui/anzol.webp" alt=""><span id="rota-b"></span></div>
+  <div id="barra"><span id="barra-n"></span><i><b id="barra-v"></b></i></div>
+  <div id="tempo"></div>
+  <div id="topo"><div id="estrelas" aria-label="Procurado"></div><button id="b-pausa" aria-label="Pausar"><i></i><i></i></button></div>
+  <div id="mapa-p"><canvas id="mini" width="220" height="220"></canvas><i id="norte">N</i></div>
+  <div id="vida"><img src="ui/vida.webp" alt=""><i><b id="vida-v"></b></i><span id="vida-n">100</span></div>
+  <div id="armas"></div>
+  <button id="b-bike"><kbd id="bk-t">E</kbd><span id="bk-x">Subir na bike</span></button>
+  <div id="mira"><i></i><i></i><i></i><i></i><b></b></div>
+  <div id="acerto"><i></i><i></i><i></i><i></i></div>
+  <div id="danos"></div>
+  <div id="ganhos"></div>
+  <div id="fala"><b id="fala-n"></b><p id="fala-t"></p></div>
+  <div id="aviso"></div>
+  <div id="dica"></div>
+  <div id="seta"><img src="ui/seta.webp" alt=""><span></span></div>
+</div>
+<div id="cartao"><p id="cartao-k"></p><h2 id="cartao-t"></h2><p id="cartao-s"></p></div>
+<div id="toque" class="some">
+  <div id="joy"><i></i></div>
+  <button id="t-fogo" aria-label="Atacar"></button><button id="t-pula" aria-label="Pular">Pular</button><button id="t-mira" aria-label="Mirar">Mirar</button>
+</div>
+<div id="borda"></div><div id="clarao"></div>
+<div id="faixas"><i></i><i></i></div>
+<div id="legenda"></div>
+<button id="pular" class="some">Pular abertura</button>
+
+<main id="menu" class="folha some">
+  <div class="coluna">
+    <img id="logo" src="ui/logo.webp" alt="Caiçara Game" width="961" height="362">
+    <p class="chamada">Dez quilômetros de orla. Uma peça na bolsa. E os vermes no caminho da balsa.</p>
+    <nav id="menu-b"></nav>
+  </div>
+  <footer><span>Um jogo da <a href="https://hybridvision.com.br/" target="_blank" rel="noopener">Hybrid Vision Co.</a></span><span>Mapa © colaboradores do <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span></footer>
+</main>
+<section id="pausa" class="folha some"><div class="coluna"><h1>Pausa</h1><nav id="pausa-b"></nav></div><div class="lado"><canvas id="mapa"></canvas><p id="mapa-l"></p></div></section>
+<section id="painel" class="folha some"><div class="coluna larga"><h1 id="painel-t"></h1><div id="painel-c"></div><nav id="painel-b"></nav></div></section>
+<section id="fim" class="folha some"><div class="centro"><p id="fim-k"></p><h1 id="fim-t"></h1><p id="fim-s"></p><nav id="fim-b"></nav></div></section>
+
+<div id="carga"><div><img src="ui/logo.webp" alt="Caiçara Game" width="961" height="362"><p id="carga-t">Montando a orla</p><i><b id="carga-v"></b></i></div></div>
+<script type="module" src="jogo.js?v=979b8794"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+CAIÇARA GAME
+Um jogo da Hybrid Vision Co.
+https://hybridvision.com.br
+
+MAPA
+Ruas, ciclovia, praia e prédios partem de dados do OpenStreetMap,
+© colaboradores do OpenStreetMap, sob a licença ODbL 1.0.
+https://www.openstreetmap.org/copyright
+Os dados da pasta "mapa" derivados do OpenStreetMap seguem a mesma licença.
+
+PROGRAMAS
+three.js, licença MIT. https://threejs.org
+meshoptimizer, licença MIT. https://github.com/zeux/meshoptimizer
+
+LETRA
+Barlow Condensed, de Jeremy Tribby, licença SIL Open Font 1.1.
+
+Personagens, comércio e situações são de ficção.
