@@ -7,6 +7,8 @@ Ruas, ciclovia, praia e prédios partem de dados do OpenStreetMap,
 © colaboradores do OpenStreetMap, sob a licença ODbL 1.0.
 https://www.openstreetmap.org/copyright
 Os dados da pasta "mapa" derivados do OpenStreetMap seguem a mesma licença.
+O relevo da Ilha Porchat parte da altitude medida pela missão SRTM (NASA e USGS,
+domínio público), lida pela Open Topo Data. https://www.opentopodata.org
 
 PROGRAMAS
 three.js, licença MIT. https://threejs.org
