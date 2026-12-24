@@ -10,6 +10,13 @@ Os dados da pasta "mapa" derivados do OpenStreetMap seguem a mesma licença.
 O relevo da Ilha Porchat parte da altitude medida pela missão SRTM (NASA e USGS,
 domínio público), lida pela Open Topo Data. https://www.opentopodata.org
 
+IGREJA
+As texturas da Basílica do Embaré (t/basilica.webp e t/basilica_m.webp) são adaptações
+da foto "At Santos, Brazil 2017 160", de Mike Peel (www.mikepeel.net), licença CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:At_Santos,_Brazil_2017_160.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+As duas texturas adaptadas seguem a mesma licença. O autor da foto não tem ligação com o jogo.
+
 PROGRAMAS
 three.js, licença MIT. https://threejs.org
 meshoptimizer, licença MIT. https://github.com/zeux/meshoptimizer
