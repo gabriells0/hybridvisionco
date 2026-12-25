@@ -336,7 +336,7 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
       <a href="#entregas">Entregas</a>
       <a href="#planos">Planos</a>
       <a href="projetos.html">Projetos</a>
-      <a href="game/">Jogo</a>
+      <a href="jogo.html">Jogo</a>
       <a href="#sobre">Sobre nós</a>
       <a href="#faq">FAQ</a>
       <a href="contato.html">Contato</a>
@@ -353,7 +353,7 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
   <a href="#entregas">Entregas</a>
   <a href="#planos">Planos</a>
   <a href="projetos.html">Projetos</a>
-  <a href="game/">Jogo</a>
+  <a href="jogo.html">Jogo</a>
   <a href="#sobre">Sobre nós</a>
   <a href="#faq">FAQ</a>
   <a href="contato.html">Contato</a>
@@ -412,45 +412,6 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
   });
 })();
 </script>
-<!-- ============ JOGO ============ -->
-<section id="jogo" class="dark jogo" aria-labelledby="jogo-t">
-  <div class="wrap center rv">
-    <img class="jogo-logo" src="game/ui/logo.webp" width="900" height="339" alt="Caiçara Game" loading="lazy">
-    <h2 class="h-sec" id="jogo-t">A nossa orla<br>virou jogo.</h2>
-    <p class="sub">Criamos um jogo de mundo aberto na orla de São Vicente e Santos. Você pedala 10 km, da Ilha Porchat até a balsa, com vermes saindo da areia.</p>
-    <div class="ctas"><a href="game/" class="pill pill-lg pill-jogo">Jogar agora</a></div>
-    <p class="jogo-nota">De graça, no celular ou no computador. Não precisa baixar nada.</p>
-  </div>
-  <div class="jogo-tela" id="jogoTela">
-    <picture>
-      <source media="(max-width:833px) and (orientation:portrait)" srcset="jogo-home-celular.webp">
-      <img src="jogo-home.webp" alt="Cena do Caiçara Game: o robô pedala na ciclovia de Santos, com os prédios da orla de um lado e o jardim da praia do outro" loading="lazy">
-    </picture>
-    <video id="jogoV" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-    <a class="jogo-ir" href="game/" tabindex="-1" aria-hidden="true"></a>
-    <button type="button" class="jogo-pausa parado" id="jogoP" aria-label="Rodar o vídeo do jogo"><svg class="parar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z"/></svg><svg class="tocar" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.8v12.4L14 8z"/></svg></button>
-  </div>
-</section>
-<script>
-/* Vídeo do jogo: só carrega quando a pessoa chega perto e para quando sai da tela */
-(function(){
-  var c=document.getElementById('jogoTela'),v=document.getElementById('jogoV'),b=document.getElementById('jogoP');if(!c||!v||!b)return;
-  var pe=window.matchMedia('(max-width:833px) and (orientation:portrait)'),calmo=window.matchMedia('(prefers-reduced-motion:reduce)').matches||!!(navigator.connection&&navigator.connection.saveData);
-  var quer=!calmo,perto=false,visto=false,atual='';
-  v.muted=true;
-  function carrega(){var s=pe.matches?'jogo-home-celular.mp4':'jogo-home.mp4';if(s===atual)return;atual=s;v.classList.remove('on');v.src=s;}
-  function vai(){if(!quer||!visto){v.pause();return;}carrega();var p=v.play();if(p&&p.catch)p.catch(function(){});}
-  function botao(){var r=!v.paused;b.classList.toggle('parado',!r);b.setAttribute('aria-label',r?'Pausar o vídeo do jogo':'Rodar o vídeo do jogo');}
-  v.addEventListener('playing',function(){v.classList.add('on');botao();});
-  v.addEventListener('pause',botao);
-  b.addEventListener('click',function(){quer=v.paused;visto=true;vai();});
-  if(pe.addEventListener)pe.addEventListener('change',function(){if(atual)vai();});
-  if(!('IntersectionObserver' in window)){visto=true;vai();return;}
-  new IntersectionObserver(function(e){if(e[0].isIntersecting&&!perto){perto=true;if(quer)carrega();}},{rootMargin:'700px 0px'}).observe(c);
-  new IntersectionObserver(function(e){visto=e[0].isIntersecting;vai();},{threshold:.12}).observe(c);
-})();
-</script>
-
 <!-- ============ CLIENTES ============ -->
 <style>
 .cl-row{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:56px}
@@ -811,7 +772,7 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
   <div class="wrap">
     <div class="f-top">Hybrid Vision Co. — Produção audiovisual por assinatura. Feita com IA, revisada por humanos. Pagamentos processados com segurança pelo Stripe. Hybrid Vision Co. · CNPJ 70.530.699/0001-87 · Rua Onze de Junho, 316 – Itararé, São Vicente/SP – CEP 11320-160 · contato@hybridvision.com.br</div>
     <div class="f-cols">
-      <div><h5>Empresa</h5><a href="#sobre">Sobre nós</a><a href="como-funciona.html">Como funciona</a><a href="#planos">Planos</a><a href="projetos.html">Projetos sob medida</a><a href="game/">Caiçara Game</a></div>
+      <div><h5>Empresa</h5><a href="#sobre">Sobre nós</a><a href="como-funciona.html">Como funciona</a><a href="#planos">Planos</a><a href="projetos.html">Projetos sob medida</a><a href="jogo.html">Caiçara Game</a></div>
       <div><h5>Clientes</h5><a href="https://billing.stripe.com/p/login/4gMeVd4lzgt86UHd1tasg00">Gerenciar assinatura</a><a href="bem-vindo.html">Enviar briefing</a><a href="#faq">FAQ</a></div>
       <div><h5>Legal</h5><a href="termos.html">Termos de Serviço</a><a href="privacidade.html">Política de Privacidade</a></div>
       <div><h5>Contato</h5><a href="contato.html">Fale conosco</a><a href="contato.html">Reclamações e reembolsos</a><a href="mailto:contato@hybridvision.com.br">contato@hybridvision.com.br</a><a href="https://www.instagram.com/hybridvision_co/" target="_blank" rel="noopener">Instagram @hybridvision_co</a></div>
