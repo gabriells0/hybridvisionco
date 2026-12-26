@@ -457,7 +457,8 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
 /* CLIENTES REAIS: para adicionar um cliente, copie uma linha e preencha.
    youtube = só o código do vídeo (depois de /shorts/). Cliente sem vídeo não aparece no site. */
 var CLIENTES=[
-  {nome:'Boutique Santa Carne', segmento:'', cidade:'Praia Grande/SP', instagram:'boutiquesantacarne', youtube:'s0xW5tMXA2U', texto:'Anúncio produzido pela Hybrid Vision a partir de fotos da própria loja: o ambiente e a equipe da casa.'}
+  {nome:'Boutique Santa Carne', segmento:'', cidade:'Praia Grande/SP', instagram:'boutiquesantacarne', youtube:'s0xW5tMXA2U', texto:'Anúncio produzido pela Hybrid Vision a partir de fotos da própria loja: o ambiente e a equipe da casa.'},
+  {nome:'Anny Bolsas', segmento:'', cidade:'', instagram:'', youtube:'eF2UAZOLAZ0', texto:'Anúncio da campanha de volta às aulas, animado a partir das imagens enviadas pela loja.'}
 ];
 (function(){
   var row=document.getElementById('clRow'), n=0;
@@ -471,7 +472,7 @@ var CLIENTES=[
     var info=document.createElement('div'); info.className='cl-info';
     var b=document.createElement('span'); b.className='cl-badge'; b.textContent='Cliente'; info.appendChild(b);
     var h=document.createElement('h3'); h.textContent=c.nome; info.appendChild(h);
-    var p=document.createElement('p'); p.textContent=c.segmento?(c.segmento+' · '+c.cidade):c.cidade; info.appendChild(p);
+    var loc=[c.segmento,c.cidade].filter(Boolean).join(' · '); if(loc){var p=document.createElement('p'); p.textContent=loc; info.appendChild(p);}
     if(c.texto){var t=document.createElement('p'); t.className='cl-txt'; t.textContent=c.texto; info.appendChild(t);}
     if(c.instagram){var a=document.createElement('a'); a.className='cl-ig'; a.href='https://www.instagram.com/'+c.instagram+'/'; a.target='_blank'; a.rel='noopener'; a.textContent='@'+c.instagram; info.appendChild(a);}
     el.appendChild(info);
