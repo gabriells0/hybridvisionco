@@ -86,6 +86,13 @@ img{display:block;max-width:100%}
 .snd.on{opacity:.55;padding:10px}
 .snd.on:hover{opacity:1}
 .snd.on span{display:none}
+.hero-grid:has(.phones){grid-template-columns:1fr 1fr;gap:48px}
+.phones{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;width:100%;max-width:580px;justify-self:center}
+.phones .phone{max-width:none;border-radius:36px;padding:8px}
+.phones .phone-screen{border-radius:28px}
+.phones .phone-b{transform:translateY(48px)}
+.phones .snd{bottom:16px;padding:8px 13px 8px 11px;font-size:12.5px;white-space:nowrap}
+.phones .snd svg{width:17px;height:17px}
 .phone-glow{position:absolute;inset:-60px;z-index:-1;background:radial-gradient(closest-side,rgba(41,151,255,.28),rgba(162,89,255,.18) 45%,transparent 75%);filter:blur(10px)}
 
 /* ---------- STRIP ---------- */
@@ -253,6 +260,13 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
   .hero p.lead{margin-left:auto;margin-right:auto}
   .ctas{justify-content:center}
   .phone{max-width:290px;border-radius:40px}
+  .hero-grid:has(.phones){grid-template-columns:1fr;gap:52px}
+  .phones{max-width:400px;gap:14px}
+  .phones .phone{max-width:none;border-radius:30px;padding:6px}
+  .phones .phone-screen{border-radius:24px}
+  .phones .phone-b{transform:translateY(32px)}
+  .phones .snd span{display:none}
+  .phones .snd{padding:9px}
   .phone-screen{border-radius:30px}
   .strip-in{grid-template-columns:1fr}
   .strip-item+.strip-item{border-left:0;border-top:1px solid #e8e8ed}
@@ -380,11 +394,19 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
       <div class="from">A partir de R$ 1.900/mês. Garantia de 7 dias.</div>
       <a href="https://www.instagram.com/hybridvision_co/" class="ig-hero" target="_blank" rel="noopener"><span class="ig-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></span><span class="ig-t"><b>@hybridvision_co</b><span>Mais trabalhos e bastidores no Instagram</span></span></a>
     </div>
-    <div class="phone rv d2" id="showreel">
-      <div class="phone-glow"></div>
-      <div class="phone-screen">
-        <iframe id="reel" src="https://www.youtube.com/embed/EO5oOmu4bik?autoplay=1&mute=1&loop=1&playlist=EO5oOmu4bik&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" title="Showreel Hybrid Vision" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-        <button type="button" class="snd" id="sndBtn" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w1" d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="w2" d="M18.8 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="x" d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Ativar som</span></button>
+    <div class="phones rv d2" id="showreel">
+      <div class="phone phone-a">
+        <div class="phone-glow"></div>
+        <div class="phone-screen">
+          <iframe id="reel2" src="https://www.youtube.com/embed/C0jxlrTQ9nc?autoplay=1&mute=1&loop=1&playlist=C0jxlrTQ9nc&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" title="Vídeo Hybrid Vision" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <button type="button" class="snd" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w1" d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="w2" d="M18.8 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="x" d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Ativar som</span></button>
+        </div>
+      </div>
+      <div class="phone phone-b">
+        <div class="phone-screen">
+          <iframe id="reel" src="https://www.youtube.com/embed/EO5oOmu4bik?autoplay=1&mute=1&loop=1&playlist=EO5oOmu4bik&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" title="Showreel Hybrid Vision" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <button type="button" class="snd" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w1" d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="w2" d="M18.8 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="x" d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Ativar som</span></button>
+        </div>
       </div>
     </div>
   </div>
@@ -400,15 +422,20 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
 
 <script>
 (function(){
-  var b=document.getElementById('sndBtn'), f=document.getElementById('reel'); if(!b||!f) return;
-  var on=false;
-  function cmd(fn,args){ try{ f.contentWindow.postMessage(JSON.stringify({event:'command',func:fn,args:args||[]}),'*'); }catch(e){} }
-  b.addEventListener('click',function(){
-    on=!on;
-    if(on){ cmd('unMute'); cmd('setVolume',[100]); cmd('playVideo'); }
-    else { cmd('mute'); }
-    b.classList.toggle('on',on);
-    b.setAttribute('aria-label', on?'Desativar som do vídeo':'Ativar som do vídeo');
+  document.querySelectorAll('.phone').forEach(function(ph){
+    var b=ph.querySelector('.snd'), f=ph.querySelector('iframe'); if(!b||!f) return;
+    var on=false;
+    function cmd(fr,fn,args){ try{ fr.contentWindow.postMessage(JSON.stringify({event:'command',func:fn,args:args||[]}),'*'); }catch(e){} }
+    b.addEventListener('click',function(){
+      on=!on;
+      if(on){
+        /* só um vídeo com som por vez */
+        document.querySelectorAll('.phone').forEach(function(o){ if(o!==ph){ var ob=o.querySelector('.snd'), of=o.querySelector('iframe'); if(ob&&ob.classList.contains('on')){ ob.click(); } } });
+        cmd(f,'unMute'); cmd(f,'setVolume',[100]); cmd(f,'playVideo');
+      } else { cmd(f,'mute'); }
+      b.classList.toggle('on',on);
+      b.setAttribute('aria-label', on?'Desativar som do vídeo':'Ativar som do vídeo');
+    });
   });
 })();
 </script>
@@ -458,7 +485,7 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
    youtube = só o código do vídeo (depois de /shorts/). Cliente sem vídeo não aparece no site. */
 var CLIENTES=[
   {nome:'Boutique Santa Carne', segmento:'', cidade:'Praia Grande/SP', instagram:'boutiquesantacarne', youtube:'s0xW5tMXA2U', texto:'Anúncio produzido pela Hybrid Vision a partir de fotos da própria loja: o ambiente e a equipe da casa.'},
-  {nome:'Anny Bolsas', segmento:'', cidade:'', instagram:'', youtube:'eF2UAZOLAZ0', texto:'Anúncio da campanha de volta às aulas, animado a partir das imagens enviadas pela loja.'}
+  {nome:'Anny Bolsas', segmento:'', cidade:'', instagram:'annybolsas', youtube:'eF2UAZOLAZ0', texto:'Anúncio da campanha de volta às aulas, animado a partir das imagens enviadas pela loja.'}
 ];
 (function(){
   var row=document.getElementById('clRow'), n=0;
