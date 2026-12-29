@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<title>Projetos sob medida — Hybrid Vision Produtora</title>
-<meta name="description" content="Produtora audiovisual com IA e direção humana: campanhas, videoclipes, institucionais, eventos e projetos artísticos. Peça seu orçamento.">
+<title>Estúdio — Hybrid Vision</title>
+<meta name="description" content="Estúdio criativo de IA com direção humana: séries, artistas virtuais e jogos originais, além de campanhas, videoclipes e projetos sob medida.">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="logo.png">
@@ -52,7 +52,7 @@
 .sv h3{font-size:22px;font-weight:700;letter-spacing:-.025em;margin-top:24px}
 .sv p{color:var(--muted);font-size:15.5px;margin-top:6px}
 .sv.dark{background:#000;color:#f5f5f7}.sv.dark p{color:#a1a1a6}
-.pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,320px));justify-content:center;gap:18px;margin-top:48px}
+.pf{display:grid;grid-template-columns:repeat(3,1fr);justify-content:center;gap:18px;margin-top:48px}
 .pf-item{border-radius:24px;overflow:hidden;background:#000;position:relative}
 .pf-item.v{aspect-ratio:9/16}.pf-item.h{aspect-ratio:16/9;grid-column:1/-1}
 .pf-item iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -60,6 +60,7 @@
 .pf-cap{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;pointer-events:none}
 .pf-cap b,.pf-soon b{display:block;font-size:17px;letter-spacing:-.02em}
 .pf-cap span,.pf-soon span{font-size:13px;opacity:.75}
+.jg{display:block;position:relative;margin-top:18px;border-radius:24px;overflow:hidden;background:#000;color:#fff}.jg:hover{text-decoration:none}.jg img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.jg-t{position:absolute;left:0;right:0;bottom:0;padding:60px 26px 22px;background:linear-gradient(transparent,rgba(0,0,0,.85))}.jg-t b{display:block;font-size:24px;letter-spacing:-.03em}.jg-t span{font-size:15px}
 .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
 .s3{border-top:2px solid var(--ink);padding-top:18px}
 .s3 b{display:block;font-size:19px;letter-spacing:-.02em;margin-bottom:6px}
@@ -85,17 +86,24 @@ body.is-sent .sent{display:block} body.is-sent #quoteForm{display:none}
 <nav><div class="nav-in"><a href="index.html" class="logo"><span class="brand-mark" id="brandMark"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="eg" x1="0" x2="1"><stop offset="0" stop-color="#2997ff"/><stop offset=".55" stop-color="#a259ff"/><stop offset="1" stop-color="#ff6a3d"/></linearGradient></defs><path d="M2.5 16C6 9.5 10.6 6.5 16 6.5S26 9.5 29.5 16C26 22.5 21.4 25.5 16 25.5S6 22.5 2.5 16z" fill="none" stroke="#1d1d1f" stroke-width="2.2" stroke-linejoin="round"/><circle cx="16" cy="16" r="5.6" fill="url(#eg)"/><circle cx="16" cy="16" r="2.2" fill="#1d1d1f"/></svg></span>Hybrid Vision</a><a href="index.html" class="back">Início</a></div></nav>
 <div class="wrapw">
 <header class="hero">
-  <div class="eyebrow">Hybrid Vision Produtora</div>
-  <h1>Projetos sob medida.</h1>
-  <p class="lead">Campanhas, videoclipes, filmes institucionais e projetos artísticos que unem imagens reais, inteligência artificial e 15 anos de direção audiovisual.</p>
-  <div class="cta"><a href="#orcamento" class="btn btn-dark">Pedir orçamento</a><a href="#portfolio" class="l">Ver portfólio</a></div>
+  <div class="eyebrow">Hybrid Vision Estúdio</div>
+  <h1>Um estúdio criativo de IA.</h1>
+  <p class="lead">Criamos nossas próprias séries, artistas e jogos. E usamos a mesma direção nos anúncios e projetos dos nossos clientes.</p>
+  <div class="cta"><a href="#portfolio" class="btn btn-dark">Ver originais</a><a href="#orcamento" class="l">Pedir orçamento</a></div>
   <div class="cred">
     <span>15+ anos de audiovisual</span>
   </div>
 </header>
 
+<section class="sec" id="portfolio">
+  <h2>Originais.</h2>
+  <p class="lead">Obras criadas e dirigidas pela Hybrid Vision, com IA e imagens reais.</p>
+  <div class="pf" id="pf"></div>
+  <a class="jg" href="jogo.html"><img src="jogo-home.webp" alt="Cena do Caiçara Game na orla de Santos" loading="lazy"><span class="jg-t"><b>Caiçara Game</b><span>Jogo original na orla de São Vicente e Santos. Jogue no navegador ›</span></span></a>
+</section>
+
 <section class="sec">
-  <h2>O que a gente produz.</h2>
+  <h2>Projetos sob medida.</h2>
   <p class="lead">Do conceito à entrega final, com o olhar de um diretor e a escala da IA.</p>
   <div class="svc">
     <div class="sv dark"><div class="e">🎬</div><h3>Filmes publicitários e campanhas</h3><p>Comerciais para TV, redes e anúncios, com cenas reais e efeitos em IA.</p></div>
@@ -105,12 +113,6 @@ body.is-sent .sent{display:block} body.is-sent #quoteForm{display:none}
     <div class="sv"><div class="e">🎨</div><h3>Projetos artísticos</h3><p>Colaborações com artistas, animação de obras e experimentos visuais.</p></div>
     <div class="sv dark"><div class="e">✨</div><h3>Algo que ainda não existe</h3><p>Tem uma ideia diferente? Conta pra gente.</p></div>
   </div>
-</section>
-
-<section class="sec" id="portfolio">
-  <h2>Portfólio.</h2>
-  <p class="lead">Uma seleção de trabalhos com imagens reais, IA e muita direção.</p>
-  <div class="pf" id="pf"></div>
 </section>
 
 <section class="sec">
@@ -150,7 +152,7 @@ body.is-sent .sent{display:block} body.is-sent #quoteForm{display:none}
   <div class="sent"><div style="font-size:52px">🎬</div><h2 style="text-align:center">Pedido de orçamento enviado!</h2><p class="lead" style="text-align:center;margin:8px auto 0">Obrigado pelo interesse. Vamos analisar a sua ideia e enviar uma proposta em até 2 dias úteis.<br>Enviamos uma confirmação para o seu e-mail. Se não encontrar, confira a caixa de spam.</p></div>
 </div>
 
-<p class="alt">Precisa de anúncios todo mês para o seu negócio? <a href="index.html#planos">Conheça os planos por assinatura ›</a></p>
+<p class="alt">Quer essa direção nos anúncios do seu negócio, todo mês? <a href="index.html#planos">Conheça os planos por assinatura ›</a></p>
 </div>
 <script>
 /* ===== PORTFÓLIO =====
@@ -177,7 +179,7 @@ var PORTFOLIO=[
 })();
 </script>
 
-<footer><div class="wrap"><span>© 2026 Hybrid Vision Co. · CNPJ 70.530.699/0001-87 · Rua Onze de Junho, 316 – Itararé, São Vicente/SP – CEP 11320-160</span><span><a href="index.html">Início</a> · <a href="como-funciona.html">Como funciona</a> · <a href="projetos.html">Projetos</a> · <a href="contato.html">Contato</a> · <a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Hybrid Vision Co. · CNPJ 70.530.699/0001-87 · Rua Onze de Junho, 316 – Itararé, São Vicente/SP – CEP 11320-160</span><span><a href="index.html">Início</a> · <a href="como-funciona.html">Como funciona</a> · <a href="projetos.html">Estúdio</a> · <a href="contato.html">Contato</a> · <a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a></span></div></footer>
 <a class="wa-float" data-wa style="display:none" aria-label="Fale no WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.7 10.8 10.5S22 26.1 16 26.1zm5.9-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
 <script>
 /* WhatsApp: coloque o número com DDI e DDD, só dígitos. Ex.: '5513999999999'. Vazio = botão escondido. */
