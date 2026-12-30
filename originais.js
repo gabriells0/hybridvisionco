@@ -2,7 +2,7 @@
    Esta lista alimenta a home (index.html) e a página Estúdio (projetos.html).
    youtube = só o código do vídeo (depois de /shorts/ ou de watch?v=). Vazio = aparece "Em breve".
    seguir  = link do botão "Seguir". */
-var CANAL='https://www.youtube.com/@HybridVisionCo';
+var CANAL='https://www.instagram.com/hybridvision_co/';
 var ORIGINAIS=[
   {id:'lacre', titulo:'O Lacre', tipo:'Websérie policial', youtube:'GWXXlcc2ny8', seguir:CANAL,
    texto:'Trama policial criada com IA e direção humana, em episódios verticais.'},
