@@ -11,8 +11,8 @@ var ORIGINAIS=[
    nota:'Obra de ficção, sem vínculo com a Encenação oficial.'},
   {id:'nexo', titulo:'MC Nexo', tipo:'Artista virtual', youtube:'ZWV6AEqoDBU', seguir:'https://www.instagram.com/mc_n3x0/',
    texto:'Um MC criado com IA, com músicas e clipes próprios.'},
-  {id:'megusta', titulo:'Megusta', tipo:'Imagens reais + IA', youtube:'bBWXq5vcgnk', seguir:CANAL,
-   texto:'Surfe filmado de verdade, com efeitos feitos em IA.'}
+  {id:'megusta', titulo:'Megusta', tipo:'Filme de surfe · Imagens reais', youtube:'bBWXq5vcgnk', seguir:CANAL,
+   texto:'Surfe filmado de verdade. Sem IA.'}
 ];
 (function(){
   function el(t,c,x){var e=document.createElement(t); if(c)e.className=c; if(x)e.textContent=x; return e;}
