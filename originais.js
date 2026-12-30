@@ -6,7 +6,7 @@ var CANAL='https://www.youtube.com/@HybridVisionCo';
 var ORIGINAIS=[
   {id:'lacre', titulo:'O Lacre', tipo:'Websérie policial', youtube:'GWXXlcc2ny8', seguir:CANAL,
    texto:'Trama policial criada com IA e direção humana, em episódios verticais.'},
-  {id:'saovicente', titulo:'São Vicente 1532', tipo:'Mockumentary · 8 episódios', youtube:'', seguir:CANAL,
+  {id:'saovicente', titulo:'São Vicente 1532', tipo:'Mockumentary · 8 episódios', youtube:'bdttLkf6iWw', seguir:CANAL,
    texto:'A fundação da vila contada como documentário, com personagens históricos que falam como a gente fala hoje.',
    nota:'Obra de ficção, sem vínculo com a Encenação oficial.'},
   {id:'nexo', titulo:'MC Nexo', tipo:'Artista virtual', youtube:'ZWV6AEqoDBU', seguir:'https://www.instagram.com/mc_n3x0/',
