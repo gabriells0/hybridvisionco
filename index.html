@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Hybrid Vision — Anúncios prontos todo mês. Feitos com IA, dirigidos por humanos.</title>
-<meta name="description" content="Produção audiovisual por assinatura para pequenos e médios negócios. Vídeos de anúncio, Reels e posts prontos todo mês, feitos com IA e revisados por um diretor criativo.">
+<title>Hybrid Vision — Estúdio de séries, artistas e anúncios com IA</title>
+<meta name="description" content="Estúdio criativo de IA de São Vicente. Criamos séries, artistas e jogos originais, colocamos marcas dentro das histórias e produzimos anúncios com direção humana.">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="Hybrid Vision — Anúncios prontos. Todo mês.">
-<meta property="og:description" content="Feitos com IA. Dirigidos por humanos. Produção audiovisual por assinatura.">
+<meta property="og:title" content="Hybrid Vision — Criamos séries que dão vontade de assistir.">
+<meta property="og:description" content="E colocamos a sua marca dentro delas. Estúdio criativo de IA, com direção humana.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -158,7 +158,7 @@ section{padding:120px 0}
 .cmp.human{background:linear-gradient(160deg,#1a1033 0%,#160f24 40%,#2a1408 100%)}
 
 /* plans */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px;align-items:stretch}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:20px;align-items:stretch}
 .plan{background:#fff;border-radius:28px;padding:44px 34px 38px;display:flex;flex-direction:column;position:relative}
 .plan.pro{box-shadow:0 0 0 2px var(--blue)}
 .plan .badge{font-size:12px;font-weight:600;color:var(--orange);height:18px;margin-bottom:6px}
@@ -277,7 +277,7 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
   .sub{font-size:19px}
   .steps,.tiles-2,.compare,.plans,.about-cols,.mvv{grid-template-columns:1fr}
   .steps{margin-top:48px}
-  .tiles-2,.bento,.compare,.plans{margin-top:44px}
+  .tiles-2,.bento,.compare{margin-top:44px}.plans{margin-top:20px}
   .tile,.cmp{padding:36px 28px}
   .tile h3{font-size:34px}
   .bento{grid-template-columns:1fr}
@@ -293,7 +293,10 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
   .plan.pro{order:-1}
 }
 </style>
-<style>.pilot{display:flex;align-items:center;justify-content:space-between;gap:32px;background:#fff;border-radius:28px;padding:36px 40px;margin-top:20px}.pilot h3{font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.1}.pilot p{font-size:16px;color:var(--text-2);margin-top:8px;max-width:600px;line-height:1.5}.pilot .tile-tag{margin-bottom:6px}@media (max-width:833px){.pilot{flex-direction:column;align-items:flex-start;padding:32px 28px;gap:22px}}
+<link rel="stylesheet" href="originais.css">
+<style>.pilot{display:flex;align-items:center;justify-content:space-between;gap:32px;background:#fff;border-radius:28px;padding:36px 40px;margin-top:64px}.pilot h3{font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.1}.pilot p{font-size:16px;color:var(--text-2);margin-top:8px;max-width:600px;line-height:1.5}.pilot .tile-tag{margin-bottom:6px}@media (max-width:833px){.pilot{flex-direction:column;align-items:flex-start;padding:32px 28px;gap:22px}}
+.h-hero.st{font-size:clamp(42px,5.4vw,66px)}
+.mk{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}.mk div{background:var(--dark-2);border-radius:28px;padding:38px 32px 40px}.mk h3{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1.12}.mk p{color:#a1a1a6;font-size:17px;margin-top:12px}.mk-cta{justify-content:center;margin-top:48px}@media (max-width:833px){.mk{grid-template-columns:1fr;margin-top:44px}}
 .pill-wa{gap:8px;font-size:17px;padding:11px 22px;background:#fff;color:var(--text);border:1px solid var(--line)}.pill-wa:hover{border-color:#25D366}.pill-wa svg{width:20px;height:20px;fill:#25D366;flex:none}.dark .pill-wa{background:transparent;color:#f5f5f7;border-color:#424245}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.2)}.wa-float svg{width:30px;height:30px;fill:#fff}</style>
 <style>
@@ -346,59 +349,57 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
       <span class="brand-mark" id="brandMark"></span>Hybrid Vision
     </a>
     <div class="nav-links">
-      <a href="como-funciona.html">Como funciona</a>
-      <a href="#clientes" class="nav-cl" style="display:none">Clientes</a>
-      <a href="#exemplos">Exemplos</a>
-      <a href="#entregas">Entregas</a>
+      <a href="#originais">Originais</a>
+      <a href="#marcas">Sua marca na série</a>
+      <a href="#clientes" class="nav-cl" style="display:none">Projetos</a>
+      <a href="#exemplos">Anúncios</a>
       <a href="#planos">Planos</a>
-      <a href="projetos.html">Estúdio</a>
       <a href="jogo.html">Jogo</a>
       <a href="#sobre">Sobre nós</a>
       <a href="#faq">FAQ</a>
       <a href="contato.html">Contato</a>
     </div>
     <a href="https://www.instagram.com/hybridvision_co/" class="nav-ig" target="_blank" rel="noopener" aria-label="Instagram @hybridvision_co"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
-    <a href="#planos" class="pill pill-blue pill-sm">Assinar</a>
+    <a href="#marcas" class="pill pill-blue pill-sm">Anuncie</a>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span></button>
   </div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="como-funciona.html">Como funciona</a>
-  <a href="#clientes" class="nav-cl" style="display:none">Clientes</a>
-  <a href="#exemplos">Exemplos</a>
-  <a href="#entregas">Entregas</a>
+  <a href="#originais">Originais</a>
+  <a href="#marcas">Sua marca na série</a>
+  <a href="#clientes" class="nav-cl" style="display:none">Projetos</a>
+  <a href="#exemplos">Anúncios</a>
   <a href="#planos">Planos</a>
-  <a href="projetos.html">Estúdio</a>
   <a href="jogo.html">Jogo</a>
   <a href="#sobre">Sobre nós</a>
   <a href="#faq">FAQ</a>
   <a href="contato.html">Contato</a>
   <a href="https://www.instagram.com/hybridvision_co/" target="_blank" rel="noopener">Instagram</a>
   <a href="contato.html" data-wa data-wa-msg="Olá! Vim pelo site da Hybrid Vision e quero falar com o diretor.">WhatsApp</a>
-  <a href="#planos" class="pill pill-blue pill-lg">Assinar agora</a>
+  <a href="#marcas" class="pill pill-blue pill-lg">Anuncie</a>
 </div>
 
 <!-- ============ HERO ============ -->
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="rv">
-      <div class="eyebrow">Produção audiovisual por assinatura</div>
-      <h1 class="h-hero">Anúncios prontos.<br>Todo mês.</h1>
-      <div class="h-hero-sub">Feitos com IA. Dirigidos por humanos.</div>
-      <p class="lead">Transformamos as fotos e os vídeos que você já tem em anúncios, Reels e posts com qualidade de cinema. Sem fotógrafo, sem agência, sem complicação.</p>
+      <div class="eyebrow">Estúdio criativo de IA</div>
+      <h1 class="h-hero st">Criamos séries que dão vontade de assistir.</h1>
+      <div class="h-hero-sub">E colocamos a sua marca dentro delas.</div>
+      <p class="lead">Somos um estúdio de São Vicente. Criamos séries, artistas e jogos próprios com IA e direção humana, e usamos o mesmo olhar nos anúncios do seu negócio.</p>
       <div class="ctas">
-        <a href="#planos" class="pill pill-blue pill-lg">Ver planos</a>
-        <a href="contato.html" class="pill pill-wa" data-wa data-wa-msg="Olá! Vim pelo site da Hybrid Vision e quero falar com o diretor."><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.7 10.8 10.5S22 26.1 16 26.1zm5.9-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Fale com o diretor</a>
+        <a href="#originais" class="pill pill-blue pill-lg">Ver originais</a>
+        <a href="#marcas" class="link">Sua marca na série</a>
       </div>
-      <div class="from">A partir de R$ 1.900/mês. Garantia de 7 dias.</div>
+      <div class="from">Só precisa de anúncios? <a href="#planos" style="color:var(--link)">Planos a partir de R$ 1.900/mês</a>.</div>
       <a href="https://www.instagram.com/hybridvision_co/" class="ig-hero" target="_blank" rel="noopener"><span class="ig-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></span><span class="ig-t"><b>@hybridvision_co</b><span>Mais trabalhos e bastidores no Instagram</span></span></a>
     </div>
     <div class="phones rv d2" id="showreel">
       <div class="phone phone-a">
         <div class="phone-glow"></div>
         <div class="phone-screen">
-          <img class="ph-poster" src="capa-acai.jpg" alt="" aria-hidden="true">
-          <iframe id="reel2" src="https://www.youtube.com/embed/C0jxlrTQ9nc?autoplay=1&mute=1&loop=1&playlist=C0jxlrTQ9nc&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" title="Vídeo Hybrid Vision" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <img class="ph-poster" src="https://i.ytimg.com/vi/GWXXlcc2ny8/oardefault.jpg" alt="" aria-hidden="true">
+          <iframe id="reel2" src="https://www.youtube.com/embed/GWXXlcc2ny8?autoplay=1&mute=1&loop=1&playlist=GWXXlcc2ny8&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" title="Trailer de O Lacre" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
           <button type="button" class="snd" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w1" d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="w2" d="M18.8 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="x" d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Ativar som</span></button>
         </div>
       </div>
@@ -414,9 +415,9 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
 
 <div class="strip">
   <div class="wrap strip-in">
-    <div class="strip-item"><b>Sem fotógrafo.</b><span>Use o material que você já tem.</span></div>
-    <div class="strip-item"><b>Revisão humana.</b><span>Cada peça aprovada por um diretor criativo.</span></div>
-    <div class="strip-item"><b>Garantia de 7 dias.</b><span>Não gostou? Devolvemos 100% do valor.</span></div>
+    <div class="strip-item"><b>Histórias próprias.</b><span>Séries, artistas e jogos criados aqui.</span></div>
+    <div class="strip-item"><b>Direção humana.</b><span>15+ anos de audiovisual por trás da IA.</span></div>
+    <div class="strip-item"><b>Feito no litoral.</b><span>De São Vicente para todo o Brasil.</span></div>
   </div>
 </div>
 
@@ -458,7 +459,38 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
   });
 })();
 </script>
-<!-- ============ CLIENTES ============ -->
+<!-- ============ ORIGINAIS (lista em originais.js) ============ -->
+<section id="originais">
+  <div class="wrap">
+    <div class="center">
+      <h2 class="h-sec">Originais.</h2>
+      <p class="sub">O que a gente cria, dirige e publica.</p>
+    </div>
+    <div class="og-row" data-originais></div>
+  </div>
+</section>
+<script src="originais.js"></script>
+
+<!-- ============ SUA MARCA NA SÉRIE ============ -->
+<section id="marcas" class="dark">
+  <div class="wrap">
+    <div class="center rv">
+      <h2 class="h-sec">Sua marca<br>dentro da história.</h2>
+      <p class="sub">Anúncio a pessoa pula. História ela acompanha.</p>
+    </div>
+    <div class="mk">
+      <div class="rv"><h3>Patrocine um episódio.</h3><p>Sua marca apresenta o episódio e aparece na abertura, no encerramento e na legenda do post.</p></div>
+      <div class="rv d1"><h3>Entre na cena.</h3><p>Seu produto ou sua loja fazem parte da trama, de um jeito que combina com os personagens.</p></div>
+      <div class="rv d2"><h3>Tenha a sua minissérie.</h3><p>Uma história curta criada para a sua marca, com roteiro, personagens e episódios próprios.</p></div>
+    </div>
+    <div class="ctas mk-cta">
+      <a href="contato.html" class="pill pill-wa" data-wa data-wa-msg="Olá! Quero saber como colocar a minha marca em uma série da Hybrid Vision."><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.7 10.8 10.5S22 26.1 16 26.1zm5.9-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Quero minha marca na série</a>
+      <a href="projetos.html#orcamento" class="link" style="color:#2997ff">Pedir orçamento</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJETOS REALIZADOS ============ -->
 <style>
 .cl-row{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:56px}
 .cl{display:flex;flex-direction:column;align-items:center;text-align:center;width:260px}
@@ -492,15 +524,15 @@ footer{background:var(--gray);font-size:12px;color:var(--text-2);padding:22px 0 
 <section id="clientes" style="display:none">
   <div class="wrap">
     <div class="center rv">
-      <div class="eyebrow">Clientes</div>
-      <h2 class="h-sec">Negócios reais.<br>Anúncios no ar.</h2>
-      <p class="sub">Marcas que já anunciam com a Hybrid Vision.</p>
+      <div class="eyebrow">Projetos realizados</div>
+      <h2 class="h-sec">Negócios reais.<br>Anúncios nossos.</h2>
+      <p class="sub">Anúncios que criamos a partir do material das próprias lojas.</p>
     </div>
     <div class="cl-row" id="clRow"></div>
   </div>
 </section>
 <script>
-/* CLIENTES REAIS: para adicionar um cliente, copie uma linha e preencha.
+/* PROJETOS REALIZADOS: para adicionar um projeto, copie uma linha e preencha.
    youtube = só o código do vídeo (depois de /shorts/). Cliente sem vídeo não aparece no site. */
 var CLIENTES=[
   {nome:'Boutique Santa Carne', segmento:'', cidade:'Praia Grande/SP', instagram:'boutiquesantacarne', youtube:'s0xW5tMXA2U', texto:'Anúncio produzido pela Hybrid Vision a partir de fotos da própria loja: o ambiente e a equipe da casa.'},
@@ -516,7 +548,7 @@ var CLIENTES=[
     sc.setAttribute('data-yt',id); sc.setAttribute('data-t','Anúncio '+c.nome); /* o vídeo é montado pelo script dos Exemplos */
     ph.appendChild(sc); el.appendChild(ph);
     var info=document.createElement('div'); info.className='cl-info';
-    var b=document.createElement('span'); b.className='cl-badge'; b.textContent='Cliente'; info.appendChild(b);
+    var b=document.createElement('span'); b.className='cl-badge'; b.textContent='Projeto'; info.appendChild(b);
     var h=document.createElement('h3'); h.textContent=c.nome; info.appendChild(h);
     var loc=[c.segmento,c.cidade].filter(Boolean).join(' · '); if(loc){var p=document.createElement('p'); p.textContent=loc; info.appendChild(p);}
     if(c.texto){var t=document.createElement('p'); t.className='cl-txt'; t.textContent=c.texto; info.appendChild(t);}
@@ -532,7 +564,7 @@ var CLIENTES=[
 <section id="como-funciona" class="dark">
   <div class="wrap">
     <div class="center rv">
-      <div class="eyebrow blue" style="color:#2997ff">Como funciona</div>
+      <div class="eyebrow blue" style="color:#2997ff">Anúncios por assinatura</div>
       <h2 class="h-sec">Do material bruto<br>ao anúncio pronto.</h2>
       <p class="sub">Você não precisa aprender nenhuma ferramenta de IA. A gente opera tudo e entrega pronto para postar.</p>
     </div>
@@ -674,9 +706,17 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
 <section id="planos" class="gray">
   <div class="wrap">
     <div class="center rv">
-      <div class="eyebrow">Planos</div>
+      <div class="eyebrow">Planos de anúncios</div>
       <h2 class="h-sec">Escolha o seu ritmo.</h2>
       <p class="sub">Escopo fechado, preço fixo e entregas todo mês. Sem orçamento surpresa.</p>
+    </div>
+    <div class="pilot rv">
+      <div>
+        <div class="tile-tag">Comece por aqui</div>
+        <h3>Comercial piloto por R$ 300.</h3>
+        <p>1 vídeo vertical de até 30 segundos, com 1 rodada de ajuste, no padrão do plano Pro. Se você assinar em até 15 dias, os R$ 300 são descontados da 1ª mensalidade. Um piloto por empresa.</p>
+      </div>
+      <a href="contato.html" class="pill pill-wa" data-wa data-wa-msg="Olá! Quero fazer o comercial piloto de R$ 300 da Hybrid Vision."><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.7 10.8 10.5S22 26.1 16 26.1zm5.9-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Pedir meu piloto</a>
     </div>
     <div class="plans">
       <div class="plan rv">
@@ -708,31 +748,6 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
         </ul>
         <a href="https://buy.stripe.com/8x2dR9f0db8O7YL5z1asg03" class="pill pill-blue" data-plan="pro">Assinar Pro</a>
       </div>
-      <div class="plan rv d2">
-        <div class="badge"></div>
-        <h3>Ultra</h3>
-        <p class="desc">Para campanhas contínuas e escala agressiva.</p>
-        <div class="price">R$ 5.900<small>/mês</small></div>
-        <div class="per"><b style="color:#1d1d1f">R$ 184 por vídeo</b> · 22% mais em conta</div>
-        <ul>
-          <li><b>32 vídeos</b> de até 60 segundos</li>
-          <li><b>40 posts</b> estáticos</li>
-          <li>Campanhas completas de lançamento</li>
-          <li>Roteirização avançada</li>
-          <li>Prioridade na fila de produção</li>
-          <li>Reunião mensal de estratégia</li>
-          <li><b>2 rodadas</b> de ajuste por entrega</li>
-        </ul>
-        <a href="https://buy.stripe.com/3cI3cv2dr3Gm7YL9Phasg04" class="pill pill-ghost" data-plan="ultra">Assinar Ultra</a>
-      </div>
-    </div>
-    <div class="pilot rv">
-      <div>
-        <div class="tile-tag">Quer testar antes de assinar?</div>
-        <h3>Comercial piloto por R$ 300.</h3>
-        <p>1 vídeo vertical de até 30 segundos, com 1 rodada de ajuste, no padrão do plano Pro. Se você assinar em até 15 dias, os R$ 300 são descontados da 1ª mensalidade. Um piloto por empresa.</p>
-      </div>
-      <a href="contato.html" class="pill pill-wa" data-wa data-wa-msg="Olá! Quero fazer o comercial piloto de R$ 300 da Hybrid Vision."><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.7 10.8 10.5S22 26.1 16 26.1zm5.9-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Pedir meu piloto</a>
     </div>
     <div class="plans-note">
       <b style="color:var(--text)">Garantia de 7 dias:</b> não gostou, devolvemos 100%. Pagamento seguro processado pelo Stripe.<br>Cancele ou troque de plano quando quiser pelo <a href="https://billing.stripe.com/p/login/4gMeVd4lzgt86UHd1tasg00">portal do cliente</a>.<br>
@@ -747,7 +762,7 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
   <div class="wrap">
     <div class="about-head rv">
       <div class="eyebrow">Sobre nós</div>
-      <h2 class="h-sec">Uma startup de audiovisual <span class="grad">nativa em IA.</span></h2>
+      <h2 class="h-sec">Um estúdio criativo <span class="grad">nativo em IA.</span></h2>
     </div>
     <div class="about-cols">
       <p class="rv">A Hybrid Vision nasceu no litoral de São Paulo com uma tese simples: <b>a inteligência artificial mudou a forma de produzir vídeo, mas não substituiu o olhar de quem sabe contar uma história.</b></p>
@@ -775,12 +790,13 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
       <h2 class="h-sec md">Perguntas frequentes.</h2>
     </div>
     <div class="faq">
+      <details><summary>Como a minha marca entra em uma série?</summary><p>De três jeitos: patrocinando um episódio, aparecendo dentro da cena ou com uma minissérie criada só para ela. A gente conversa, propõe a ideia e fecha o valor antes de produzir. <a href="contato.html" data-wa data-wa-msg="Olá! Quero saber como colocar a minha marca em uma série da Hybrid Vision.">Fale com o diretor</a>.</p></details>
       <details><summary>Preciso contratar fotógrafo ou gravar algo profissional?</summary><p>Não. Você envia o material que já tem (fotos, logo, catálogo, cardápio) ou grava vídeos simples no celular seguindo o nosso guia. A gente transforma isso em peças cinematográficas.</p></details>
       <details><summary>Vocês atendem a minha cidade?</summary><p>Sim. Somos 100% remotos e atendemos negócios de todo o Brasil. Todo o processo acontece online: você envia o material pelo formulário e recebe as peças prontas por link.</p></details>
       <details><summary>Que material eu preciso enviar?</summary><p>O que você já tiver: fotos e vídeos do seu espaço, dos produtos e da equipe (pode ser do celular), logo, cardápio ou catálogo e as cores da marca. Se não tiver material, produzimos peças 100% em IA a partir do seu briefing.</p></details>
-      <details><summary>Quantas alterações posso pedir?</summary><p>Cada entrega inclui ajustes finos dentro do briefing aprovado (1 rodada no Básico, 2 rodadas no Pro e no Ultra), como troca de texto, corte ou cor. Erros técnicos ou desvios do briefing são corrigidos sem custo.</p></details>
+      <details><summary>Quantas alterações posso pedir?</summary><p>Cada entrega inclui ajustes finos dentro do briefing aprovado (1 rodada no Básico, 2 rodadas no Pro), como troca de texto, corte ou cor. Erros técnicos ou desvios do briefing são corrigidos sem custo.</p></details>
       <details><summary>E se eu mudar de ideia depois de aprovar o briefing?</summary><p>Mudanças de conceito, roteiro ou cenas depois da aprovação contam como uma nova solicitação e usam uma peça do seu plano no mês.</p></details>
-      <details><summary>Em quanto tempo recebo as peças?</summary><p>A primeira peça chega em até 5 dias úteis depois do briefing aprovado, e as demais ao longo do mês. Assinantes do plano Ultra têm prioridade na fila de produção. <a href="como-funciona.html">Veja o passo a passo</a>.</p></details>
+      <details><summary>Em quanto tempo recebo as peças?</summary><p>A primeira peça chega em até 5 dias úteis depois do briefing aprovado, e as demais ao longo do mês. <a href="como-funciona.html">Veja o passo a passo</a>.</p></details>
       <details><summary>E se eu não gostar?</summary><p>Você tem garantia de 7 dias: se cancelar em até 7 dias depois da assinatura, devolvemos 100% do valor. Durante esses 7 dias, as peças chegam como prévia, com marca d’água. Os arquivos finais, em alta qualidade, são liberados quando o prazo termina. Depois disso, pode cancelar quando quiser, sem multa. Para qualquer problema, fale com a gente pela <a href="contato.html">página de contato</a>. Respondemos em até 1 dia útil.</p></details>
       <details><summary>Posso testar antes de assinar?</summary><p>Sim. O comercial piloto custa R$ 300: 1 vídeo vertical de até 30 segundos, no padrão do plano Pro, com 1 rodada de ajuste, entregue em até 5 dias úteis após o briefing aprovado. Se você assinar qualquer plano em até 15 dias, o valor é descontado da 1ª mensalidade. É um piloto por empresa. <a href="contato.html" data-wa data-wa-msg="Olá! Quero fazer o comercial piloto de R$ 300 da Hybrid Vision.">Peça o seu pelo WhatsApp</a>.</p></details>
       <details><summary>Como funciona o pagamento e o cancelamento?</summary><p>A assinatura é cobrada todo mês no cartão de crédito, pelo Stripe. Você pode trocar de plano, atualizar o cartão ou cancelar quando quiser pelo <a href="https://billing.stripe.com/p/login/4gMeVd4lzgt86UHd1tasg00">portal do cliente</a>. O cancelamento vale ao fim do período já pago.</p></details>
@@ -807,9 +823,9 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
 <section class="dark final">
   <div class="wrap rv">
     <h2 class="h-sec">Sua marca merece<br><span class="grad">parecer grande.</span></h2>
-    <p class="sub" style="margin-left:auto;margin-right:auto">Assine hoje e receba seus primeiros vídeos prontos, revisados por humanos.</p>
+    <p class="sub" style="margin-left:auto;margin-right:auto">Dentro de uma série nossa ou em um anúncio só seu.</p>
     <div class="ctas">
-      <a href="#planos" class="pill pill-blue pill-lg">Ver planos</a>
+      <a href="#marcas" class="pill pill-blue pill-lg">Sua marca na série</a>
       <a href="contato.html" class="pill pill-wa" data-wa data-wa-msg="Olá! Vim pelo site da Hybrid Vision e quero falar com o diretor."><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.7 10.8 10.5S22 26.1 16 26.1zm5.9-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Fale com o diretor</a>
     </div>
   </div>
@@ -818,7 +834,7 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
 <!-- ============ FOOTER ============ -->
 <footer>
   <div class="wrap">
-    <div class="f-top">Hybrid Vision Co. — Produção audiovisual por assinatura. Feita com IA, revisada por humanos. Pagamentos processados com segurança pelo Stripe. Hybrid Vision Co. · CNPJ 70.530.699/0001-87 · Rua Onze de Junho, 316 – Itararé, São Vicente/SP – CEP 11320-160 · contato@hybridvision.com.br</div>
+    <div class="f-top">Hybrid Vision Co. — Estúdio criativo de IA: séries, artistas, jogos e anúncios, com direção humana. Pagamentos processados com segurança pelo Stripe. Hybrid Vision Co. · CNPJ 70.530.699/0001-87 · Rua Onze de Junho, 316 – Itararé, São Vicente/SP – CEP 11320-160 · contato@hybridvision.com.br</div>
     <div class="f-cols">
       <div><h5>Empresa</h5><a href="#sobre">Sobre nós</a><a href="como-funciona.html">Como funciona</a><a href="#planos">Planos</a><a href="projetos.html">Estúdio</a><a href="jogo.html">Caiçara Game</a></div>
       <div><h5>Clientes</h5><a href="https://billing.stripe.com/p/login/4gMeVd4lzgt86UHd1tasg00">Gerenciar assinatura</a><a href="bem-vindo.html">Enviar briefing</a><a href="#faq">FAQ</a></div>
@@ -870,8 +886,7 @@ document.querySelectorAll('.ex-screen').forEach(function(el){
   /* Janela de assinatura */
   var plans={
     basico:{n:'Plano Básico',p:'R$ 1.900',i:['8 vídeos de até 30 segundos','10 posts estáticos','Legendas e trilha sonora','1 rodada de ajuste por entrega','Revisão humana em todas as peças']},
-    pro:{n:'Plano Pro',p:'R$ 3.200',i:['16 vídeos de até 30 segundos','20 posts estáticos','Cortes verticais para Reels e TikTok','Estratégia de copy e gancho','2 rodadas de ajuste por entrega','R$ 200 por vídeo: 16% mais em conta que o Básico']},
-    ultra:{n:'Plano Ultra',p:'R$ 5.900',i:['32 vídeos de até 60 segundos','40 posts estáticos','Campanhas completas de lançamento','Prioridade na fila de produção','Reunião mensal de estratégia','2 rodadas de ajuste por entrega','R$ 184 por vídeo: 22% mais em conta que o Básico']}
+    pro:{n:'Plano Pro',p:'R$ 3.200',i:['16 vídeos de até 30 segundos','20 posts estáticos','Cortes verticais para Reels e TikTok','Estratégia de copy e gancho','2 rodadas de ajuste por entrega','R$ 200 por vídeo: 16% mais em conta que o Básico']}
   };
   var m=document.getElementById('checkout');
   function open(k,href){
