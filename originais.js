@@ -1,23 +1,24 @@
 /* ===== ORIGINAIS DA HYBRID VISION =====
    Esta lista alimenta a home (index.html) e a página Estúdio (projetos.html).
    youtube = só o código do vídeo (depois de /shorts/ ou de watch?v=). Vazio = aparece "Em breve".
+   capa    = imagem em pé (720x1280) na pasta capas. Vazio = usa a capa do YouTube.
    seguir  = link do botão "Seguir". */
 var CANAL='https://www.instagram.com/hybridvision_co/';
 var ORIGINAIS=[
-  {id:'lacre', titulo:'O Lacre', tipo:'Websérie policial', youtube:'GWXXlcc2ny8', seguir:CANAL,
+  {id:'lacre', titulo:'O Lacre', tipo:'Websérie policial', youtube:'GWXXlcc2ny8', capa:'capas/lacre.jpg', seguir:CANAL,
    texto:'Trama policial criada com IA e direção humana, em episódios verticais.'},
-  {id:'saovicente', titulo:'São Vicente 1532', tipo:'Mockumentary · 8 episódios', youtube:'bdttLkf6iWw', seguir:CANAL,
+  {id:'saovicente', titulo:'São Vicente 1532', tipo:'Mockumentary · 8 episódios', youtube:'bdttLkf6iWw', capa:'capas/saovicente.jpg', seguir:CANAL,
    texto:'A fundação da vila contada como documentário, com personagens históricos que falam como a gente fala hoje.',
    nota:'Obra de ficção, sem vínculo com a Encenação oficial.'},
-  {id:'nexo', titulo:'MC Nexo', tipo:'Artista virtual', youtube:'ZWV6AEqoDBU', seguir:'https://www.instagram.com/mc_n3x0/',
+  {id:'nexo', titulo:'MC Nexo', tipo:'Artista virtual', youtube:'ZWV6AEqoDBU', capa:'capas/nexo.jpg', seguir:'https://www.instagram.com/mc_n3x0/',
    texto:'Um MC criado com IA, com músicas e clipes próprios.'},
-  {id:'megusta', titulo:'Megusta', tipo:'Filme de surfe · Imagens reais', youtube:'bBWXq5vcgnk', seguir:CANAL,
+  {id:'megusta', titulo:'Megusta', tipo:'Filme de surfe · Imagens reais', youtube:'bBWXq5vcgnk', capa:'capas/megusta.jpg', seguir:CANAL,
    texto:'Surfe filmado de verdade. Sem IA.'}
 ];
 (function(){
   function el(t,c,x){var e=document.createElement(t); if(c)e.className=c; if(x)e.textContent=x; return e;}
-  function capa(id){
-    var i=el('img'); i.alt=''; i.loading='lazy'; i.src='https://i.ytimg.com/vi/'+id+'/oardefault.jpg';
+  function capa(id,img){
+    var i=el('img'); i.alt=''; i.loading='lazy'; if(img){i.src=img; return i;} i.src='https://i.ytimg.com/vi/'+id+'/oardefault.jpg';
     i.onerror=function(){i.onerror=null; i.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';}; return i;
   }
   document.querySelectorAll('[data-originais]').forEach(function(box){
@@ -32,7 +33,7 @@ var ORIGINAIS=[
       }
       if(id){
         var b=el('button','og-play'); b.type='button'; b.setAttribute('aria-label','Assistir '+o.titulo);
-        b.appendChild(capa(id)); b.appendChild(el('i')); b.addEventListener('click',tocar); tela.appendChild(b);
+        b.appendChild(capa(id,o.capa)); b.appendChild(el('i')); b.addEventListener('click',tocar); tela.appendChild(b);
       } else {
         var s=el('div','og-breve'); s.appendChild(el('b','',o.titulo)); s.appendChild(el('span','','Em breve')); tela.appendChild(s);
       }
