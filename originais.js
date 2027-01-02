@@ -5,11 +5,11 @@
    seguir  = link do botão "Seguir". */
 var CANAL='https://www.instagram.com/hybridvision_co/';
 var ORIGINAIS=[
-  {id:'render', titulo:'RENDER', tipo:'Série dramática · 6 episódios', youtube:'md-XD20Ylh4', capa:'capas/render.jpg', seguir:CANAL,
+  {id:'render', titulo:'RENDER', tipo:'Série dramática', youtube:'md-XD20Ylh4', capa:'capas/render.jpg', seguir:CANAL,
    texto:'Um jovem sem nada fica rico da noite para o dia editando vídeos com IA. E descobre o preço disso.'},
   {id:'lacre', titulo:'O Lacre', tipo:'Websérie policial', youtube:'GWXXlcc2ny8', capa:'capas/lacre.jpg', seguir:CANAL,
    texto:'Trama policial criada com IA e direção humana, em episódios verticais.'},
-  {id:'saovicente', titulo:'São Vicente 1532', tipo:'Mockumentary · 8 episódios', youtube:'bdttLkf6iWw', capa:'capas/saovicente.jpg', seguir:CANAL,
+  {id:'saovicente', titulo:'São Vicente 1532', tipo:'Mockumentary', youtube:'bdttLkf6iWw', capa:'capas/saovicente.jpg', seguir:CANAL,
    texto:'A fundação da vila contada como documentário, com personagens históricos que falam como a gente fala hoje.',
    nota:'Obra de ficção, sem vínculo com a Encenação oficial.'},
   {id:'nexo', titulo:'MC Nexo', tipo:'Artista virtual', youtube:'ZWV6AEqoDBU', capa:'capas/nexo.jpg', seguir:'https://www.instagram.com/mc_n3x0/',
